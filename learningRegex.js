@@ -50,11 +50,29 @@ const pat2 = "01335975321";
    * [] character set1
    * [^] negate symbol of character set - dont want these characters to appear after ^
    *
-   * ? Zero or 1 quantifier (makes the 1 preceding optional) - not like + - the one appearing previously can be optional
+   * ? Zero or 1 quantifier bur (makes the 1 preceding optional) - not like + - the one appearing previously can be optional
    * . Any character whatsoever sxcept the new line
    * * zero or more quantifier (a bit like +)
    *
+   * he?llo?
+   * hello
+   * hell
+   * hll
+   * hllo
+   * o - does not match
+   * also in character sets
+   * a[a-z]? a aa matches 123 does not match
    *
+   * car.
+   * cara car card cart matches - anything except a new line
+   * .+ 0asasasd123123sdas[]]]asdafq_++ASD@#!@#!@#% - 1 match
    *
+   * a[a-z]* 0 or 1 quaantifier as many times as you want
+   * asasdasdqweqaaadasdasdasd matches
+   * sererssdserefrbd does not match
+   * asdfgdfdxcaasd123123 but only till the point before 1 starts
+   *
+   * $ - end of string
+   * a[a-z]*$  as matches asdasdasd matches asdasdasdqedqasdc123 does not match  asasdasdqweqaaadasdasdasdsererssdserefrbdasdfgdfdxcaas123123 does not match
    */
 }
